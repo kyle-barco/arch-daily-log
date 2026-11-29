@@ -1,11 +1,11 @@
 {
-  "total_entries": 2863,
+  "total_entries": 2864,
   "latest": {
-    "timestamp": "2026-11-29T15:56:49+08:00",
-    "title": "Design for idempotency",
-    "category": "APIs",
-    "source": "https://www.rfc-editor.org/rfc/rfc7231",
-    "content": "Idempotent create/update endpoints make retries safe under network failures and reduce accidental duplicate operations."
+    "timestamp": "2026-11-30T06:53:37+08:00",
+    "title": "Log with stable keys",
+    "category": "Observability",
+    "source": "https://opentelemetry.io/docs/concepts/signals/logs/",
+    "content": "Structured logs with predictable field names make filtering and alerting far easier than free-form log lines."
   },
   "top_categories": [
     [
@@ -17,24 +17,19 @@
       144
     ],
     [
+      "Observability",
+      144
+    ],
+    [
       "Security",
       144
     ],
     [
       "Testing",
       144
-    ],
-    [
-      "Accessibility",
-      143
     ]
   ],
   "recent_timeline": [
-    {
-      "timestamp": "2026-11-24T13:58:04+08:00",
-      "title": "Fail fast on lint and tests",
-      "category": "CI/CD"
-    },
     {
       "timestamp": "2026-11-25T09:24:29+08:00",
       "title": "Measure before tuning",
@@ -79,9 +74,14 @@
       "timestamp": "2026-11-29T15:56:49+08:00",
       "title": "Design for idempotency",
       "category": "APIs"
+    },
+    {
+      "timestamp": "2026-11-30T06:53:37+08:00",
+      "title": "Log with stable keys",
+      "category": "Observability"
     }
   ],
-  "today_note": "notes/2026-11-29.md",
+  "today_note": "notes/2026-11-30.md",
   "day_counts": {
     "2026-04-16": 4,
     "2026-04-17": 18,
@@ -293,6 +293,7 @@
     "2026-11-26": 2,
     "2026-11-27": 2,
     "2026-11-28": 1,
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 1
   }
 }
