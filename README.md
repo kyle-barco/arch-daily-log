@@ -10,28 +10,29 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 
 ## Dashboard
 
-- Total archive entries: **2866**
-- Today's entries: **3**
-- Today's note: `notes/2026-11-30.md`
+- Total archive entries: **2867**
+- Today's entries: **1**
+- Today's note: `notes/2026-12-01.md`
 
 ### Latest Entry
 
-- Timestamp: `2026-11-30T22:44:51+08:00`
-- Title: **Optimize first contentful view**
-- Category: `Frontend`
-- Source: https://web.dev/
-- Summary: Prioritizing critical rendering path assets improves perceived performance more than micro-optimizing non-critical code paths.
+- Timestamp: `2026-12-01T13:10:45+08:00`
+- Title: **Set realistic timeouts everywhere**
+- Category: `Backend`
+- Source: https://sre.google/sre-book/addressing-cascading-failures/
+- Summary: Explicit timeouts on outbound calls prevent thread exhaustion and keep cascading failures contained.
 
 ### Top Categories
 
 - `APIs`: 144
 - `Architecture`: 144
+- `Backend`: 144
 - `Databases`: 144
 - `Frontend`: 144
-- `Observability`: 144
 
 ### Recent Timeline
 
+- `2026-12-01T13:10:45+08:00` | **Set realistic timeouts everywhere** (Backend)
 - `2026-11-30T22:44:51+08:00` | **Optimize first contentful view** (Frontend)
 - `2026-11-30T11:52:22+08:00` | **Keep boundaries explicit** (Architecture)
 - `2026-11-30T06:53:37+08:00` | **Log with stable keys** (Observability)
@@ -41,4 +42,3 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 - `2026-11-27T19:55:40+08:00` | **Write one behavior per test** (Testing)
 - `2026-11-27T10:59:52+08:00` | **Use virtual environments by default** (Python)
 - `2026-11-26T19:28:34+08:00` | **Prefer small focused commits** (Git)
-- `2026-11-26T10:33:53+08:00` | **Write decisions down** (Leadership)

@@ -1,11 +1,11 @@
 {
-  "total_entries": 2866,
+  "total_entries": 2867,
   "latest": {
-    "timestamp": "2026-11-30T22:44:51+08:00",
-    "title": "Optimize first contentful view",
-    "category": "Frontend",
-    "source": "https://web.dev/",
-    "content": "Prioritizing critical rendering path assets improves perceived performance more than micro-optimizing non-critical code paths."
+    "timestamp": "2026-12-01T13:10:45+08:00",
+    "title": "Set realistic timeouts everywhere",
+    "category": "Backend",
+    "source": "https://sre.google/sre-book/addressing-cascading-failures/",
+    "content": "Explicit timeouts on outbound calls prevent thread exhaustion and keep cascading failures contained."
   },
   "top_categories": [
     [
@@ -17,24 +17,19 @@
       144
     ],
     [
+      "Backend",
+      144
+    ],
+    [
       "Databases",
       144
     ],
     [
       "Frontend",
       144
-    ],
-    [
-      "Observability",
-      144
     ]
   ],
   "recent_timeline": [
-    {
-      "timestamp": "2026-11-26T10:33:53+08:00",
-      "title": "Write decisions down",
-      "category": "Leadership"
-    },
     {
       "timestamp": "2026-11-26T19:28:34+08:00",
       "title": "Prefer small focused commits",
@@ -79,9 +74,14 @@
       "timestamp": "2026-11-30T22:44:51+08:00",
       "title": "Optimize first contentful view",
       "category": "Frontend"
+    },
+    {
+      "timestamp": "2026-12-01T13:10:45+08:00",
+      "title": "Set realistic timeouts everywhere",
+      "category": "Backend"
     }
   ],
-  "today_note": "notes/2026-11-30.md",
+  "today_note": "notes/2026-12-01.md",
   "day_counts": {
     "2026-04-16": 4,
     "2026-04-17": 18,
@@ -294,6 +294,7 @@
     "2026-11-27": 2,
     "2026-11-28": 1,
     "2026-11-29": 2,
-    "2026-11-30": 3
+    "2026-11-30": 3,
+    "2026-12-01": 1
   }
 }
