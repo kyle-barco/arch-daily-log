@@ -1,13 +1,17 @@
 {
-  "total_entries": 2879,
+  "total_entries": 2880,
   "latest": {
-    "timestamp": "2026-12-10T12:34:37+08:00",
-    "title": "Use virtual environments by default",
-    "category": "Python",
-    "source": "https://docs.python.org/3/library/venv.html",
-    "content": "Project-specific virtual environments prevent dependency leaks across projects and make builds more reproducible on CI."
+    "timestamp": "2026-12-11T18:14:09+08:00",
+    "title": "Write one behavior per test",
+    "category": "Testing",
+    "source": "https://martinfowler.com/bliki/UnitTest.html",
+    "content": "Single-purpose tests fail with clearer intent and reduce time spent diagnosing what actually regressed."
   },
   "top_categories": [
+    [
+      "Testing",
+      145
+    ],
     [
       "APIs",
       144
@@ -23,18 +27,9 @@
     [
       "Backend",
       144
-    ],
-    [
-      "CI/CD",
-      144
     ]
   ],
   "recent_timeline": [
-    {
-      "timestamp": "2026-12-05T09:57:06+08:00",
-      "title": "Use exponential backoff with jitter",
-      "category": "Reliability"
-    },
     {
       "timestamp": "2026-12-05T18:10:30+08:00",
       "title": "Keep runbooks close to code",
@@ -79,9 +74,14 @@
       "timestamp": "2026-12-10T12:34:37+08:00",
       "title": "Use virtual environments by default",
       "category": "Python"
+    },
+    {
+      "timestamp": "2026-12-11T18:14:09+08:00",
+      "title": "Write one behavior per test",
+      "category": "Testing"
     }
   ],
-  "today_note": "notes/2026-12-10.md",
+  "today_note": "notes/2026-12-11.md",
   "day_counts": {
     "2026-04-16": 4,
     "2026-04-17": 18,
@@ -303,6 +303,7 @@
     "2026-12-07": 2,
     "2026-12-08": 1,
     "2026-12-09": 2,
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-11": 1
   }
 }
