@@ -1,15 +1,19 @@
 {
-  "total_entries": 2884,
+  "total_entries": 2885,
   "latest": {
-    "timestamp": "2026-12-14T18:41:17+08:00",
-    "title": "Log with stable keys",
-    "category": "Observability",
-    "source": "https://opentelemetry.io/docs/concepts/signals/logs/",
-    "content": "Structured logs with predictable field names make filtering and alerting far easier than free-form log lines."
+    "timestamp": "2026-12-15T15:57:28+08:00",
+    "title": "Keep boundaries explicit",
+    "category": "Architecture",
+    "source": "https://12factor.net/",
+    "content": "Defining module boundaries early reduces accidental coupling and keeps refactors local instead of system-wide."
   },
   "top_categories": [
     [
       "APIs",
+      145
+    ],
+    [
+      "Architecture",
       145
     ],
     [
@@ -23,18 +27,9 @@
     [
       "Security",
       145
-    ],
-    [
-      "Testing",
-      145
     ]
   ],
   "recent_timeline": [
-    {
-      "timestamp": "2026-12-07T12:23:21+08:00",
-      "title": "Measure before tuning",
-      "category": "Performance"
-    },
     {
       "timestamp": "2026-12-08T12:44:05+08:00",
       "title": "Keyboard support is a baseline",
@@ -79,9 +74,14 @@
       "timestamp": "2026-12-14T18:41:17+08:00",
       "title": "Log with stable keys",
       "category": "Observability"
+    },
+    {
+      "timestamp": "2026-12-15T15:57:28+08:00",
+      "title": "Keep boundaries explicit",
+      "category": "Architecture"
     }
   ],
-  "today_note": "notes/2026-12-14.md",
+  "today_note": "notes/2026-12-15.md",
   "day_counts": {
     "2026-04-16": 4,
     "2026-04-17": 18,
@@ -307,6 +307,7 @@
     "2026-12-11": 1,
     "2026-12-12": 1,
     "2026-12-13": 1,
-    "2026-12-14": 2
+    "2026-12-14": 2,
+    "2026-12-15": 1
   }
 }
