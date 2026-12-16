@@ -10,28 +10,29 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 
 ## Dashboard
 
-- Total archive entries: **2885**
+- Total archive entries: **2886**
 - Today's entries: **1**
-- Today's note: `notes/2026-12-15.md`
+- Today's note: `notes/2026-12-16.md`
 
 ### Latest Entry
 
-- Timestamp: `2026-12-15T15:57:28+08:00`
-- Title: **Keep boundaries explicit**
-- Category: `Architecture`
-- Source: https://12factor.net/
-- Summary: Defining module boundaries early reduces accidental coupling and keeps refactors local instead of system-wide.
+- Timestamp: `2026-12-16T11:28:33+08:00`
+- Title: **Optimize first contentful view**
+- Category: `Frontend`
+- Source: https://web.dev/
+- Summary: Prioritizing critical rendering path assets improves perceived performance more than micro-optimizing non-critical code paths.
 
 ### Top Categories
 
 - `APIs`: 145
 - `Architecture`: 145
 - `Databases`: 145
+- `Frontend`: 145
 - `Observability`: 145
-- `Security`: 145
 
 ### Recent Timeline
 
+- `2026-12-16T11:28:33+08:00` | **Optimize first contentful view** (Frontend)
 - `2026-12-15T15:57:28+08:00` | **Keep boundaries explicit** (Architecture)
 - `2026-12-14T18:41:17+08:00` | **Log with stable keys** (Observability)
 - `2026-12-14T07:09:47+08:00` | **Design for idempotency** (APIs)
@@ -41,4 +42,3 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 - `2026-12-10T12:34:37+08:00` | **Use virtual environments by default** (Python)
 - `2026-12-09T21:39:37+08:00` | **Prefer small focused commits** (Git)
 - `2026-12-09T09:42:00+08:00` | **Write decisions down** (Leadership)
-- `2026-12-08T12:44:05+08:00` | **Keyboard support is a baseline** (Accessibility)
