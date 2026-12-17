@@ -26009,6 +26009,15 @@
       "title": "Use exponential backoff with jitter",
       "content": "Backoff plus jitter avoids retry storms and improves recovery behavior when downstream systems are degraded.",
       "source": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
+    },
+    {
+      "id": "entry-2026-12-18-9fc9c5aa6c",
+      "date": "2026-12-18",
+      "timestamp": "2026-12-18T07:21:04+08:00",
+      "category": "Documentation",
+      "title": "Keep runbooks close to code",
+      "content": "Version-controlled operational runbooks age better than external docs and stay aligned with implementation changes.",
+      "source": "https://sre.google/workbook/"
     }
   ]
 }
