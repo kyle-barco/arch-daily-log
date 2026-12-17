@@ -10,28 +10,29 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 
 ## Dashboard
 
-- Total archive entries: **2888**
-- Today's entries: **1**
+- Total archive entries: **2889**
+- Today's entries: **2**
 - Today's note: `notes/2026-12-17.md`
 
 ### Latest Entry
 
-- Timestamp: `2026-12-17T06:22:39+08:00`
-- Title: **Automate rollback paths**
-- Category: `DevOps`
-- Source: https://cloud.google.com/architecture/devops
-- Summary: A tested rollback mechanism shortens incident duration and increases confidence during high-frequency deployments.
+- Timestamp: `2026-12-17T10:38:11+08:00`
+- Title: **Name intent, not mechanics**
+- Category: `Code Quality`
+- Source: https://martinfowler.com/books/clean-code.html
+- Summary: Readable names should communicate business intent so maintainers understand why code exists before how it works.
 
 ### Top Categories
 
 - `APIs`: 145
 - `Architecture`: 145
 - `Backend`: 145
+- `Code Quality`: 145
 - `Databases`: 145
-- `DevOps`: 145
 
 ### Recent Timeline
 
+- `2026-12-17T10:38:11+08:00` | **Name intent, not mechanics** (Code Quality)
 - `2026-12-17T06:22:39+08:00` | **Automate rollback paths** (DevOps)
 - `2026-12-16T22:44:14+08:00` | **Set realistic timeouts everywhere** (Backend)
 - `2026-12-16T11:28:33+08:00` | **Optimize first contentful view** (Frontend)
@@ -41,4 +42,3 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 - `2026-12-13T15:44:02+08:00` | **Add indexes for real query patterns** (Databases)
 - `2026-12-12T11:22:53+08:00` | **Rotate credentials on schedule** (Security)
 - `2026-12-11T18:14:09+08:00` | **Write one behavior per test** (Testing)
-- `2026-12-10T12:34:37+08:00` | **Use virtual environments by default** (Python)
