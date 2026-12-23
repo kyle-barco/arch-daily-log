@@ -1,11 +1,11 @@
 {
-  "total_entries": 2907,
+  "total_entries": 2908,
   "latest": {
-    "timestamp": "2026-12-23T13:53:22+08:00",
-    "title": "Set realistic timeouts everywhere",
-    "category": "Backend",
-    "source": "https://sre.google/sre-book/addressing-cascading-failures/",
-    "content": "Explicit timeouts on outbound calls prevent thread exhaustion and keep cascading failures contained."
+    "timestamp": "2026-12-23T20:55:31+08:00",
+    "title": "Automate rollback paths",
+    "category": "DevOps",
+    "source": "https://cloud.google.com/architecture/devops",
+    "content": "A tested rollback mechanism shortens incident duration and increases confidence during high-frequency deployments."
   },
   "top_categories": [
     [
@@ -25,16 +25,11 @@
       146
     ],
     [
-      "Frontend",
+      "DevOps",
       146
     ]
   ],
   "recent_timeline": [
-    {
-      "timestamp": "2026-12-20T13:26:29+08:00",
-      "title": "Prefer small focused commits",
-      "category": "Git"
-    },
     {
       "timestamp": "2026-12-20T18:59:34+08:00",
       "title": "Use virtual environments by default",
@@ -79,6 +74,11 @@
       "timestamp": "2026-12-23T13:53:22+08:00",
       "title": "Set realistic timeouts everywhere",
       "category": "Backend"
+    },
+    {
+      "timestamp": "2026-12-23T20:55:31+08:00",
+      "title": "Automate rollback paths",
+      "category": "DevOps"
     }
   ],
   "today_note": "notes/2026-12-23.md",
@@ -316,6 +316,6 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 3,
-    "2026-12-23": 2
+    "2026-12-23": 3
   }
 }

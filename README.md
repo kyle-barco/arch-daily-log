@@ -10,17 +10,17 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 
 ## Dashboard
 
-- Total archive entries: **2907**
-- Today's entries: **2**
+- Total archive entries: **2908**
+- Today's entries: **3**
 - Today's note: `notes/2026-12-23.md`
 
 ### Latest Entry
 
-- Timestamp: `2026-12-23T13:53:22+08:00`
-- Title: **Set realistic timeouts everywhere**
-- Category: `Backend`
-- Source: https://sre.google/sre-book/addressing-cascading-failures/
-- Summary: Explicit timeouts on outbound calls prevent thread exhaustion and keep cascading failures contained.
+- Timestamp: `2026-12-23T20:55:31+08:00`
+- Title: **Automate rollback paths**
+- Category: `DevOps`
+- Source: https://cloud.google.com/architecture/devops
+- Summary: A tested rollback mechanism shortens incident duration and increases confidence during high-frequency deployments.
 
 ### Top Categories
 
@@ -28,10 +28,11 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 - `Architecture`: 146
 - `Backend`: 146
 - `Databases`: 146
-- `Frontend`: 146
+- `DevOps`: 146
 
 ### Recent Timeline
 
+- `2026-12-23T20:55:31+08:00` | **Automate rollback paths** (DevOps)
 - `2026-12-23T13:53:22+08:00` | **Set realistic timeouts everywhere** (Backend)
 - `2026-12-23T08:04:39+08:00` | **Optimize first contentful view** (Frontend)
 - `2026-12-22T20:52:39+08:00` | **Keep boundaries explicit** (Architecture)
@@ -41,4 +42,3 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 - `2026-12-21T09:52:51+08:00` | **Rotate credentials on schedule** (Security)
 - `2026-12-21T06:58:38+08:00` | **Write one behavior per test** (Testing)
 - `2026-12-20T18:59:34+08:00` | **Use virtual environments by default** (Python)
-- `2026-12-20T13:26:29+08:00` | **Prefer small focused commits** (Git)
