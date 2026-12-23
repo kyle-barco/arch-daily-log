@@ -1,11 +1,11 @@
 {
-  "total_entries": 2908,
+  "total_entries": 2909,
   "latest": {
-    "timestamp": "2026-12-23T20:55:31+08:00",
-    "title": "Automate rollback paths",
-    "category": "DevOps",
-    "source": "https://cloud.google.com/architecture/devops",
-    "content": "A tested rollback mechanism shortens incident duration and increases confidence during high-frequency deployments."
+    "timestamp": "2026-12-24T07:47:23+08:00",
+    "title": "Name intent, not mechanics",
+    "category": "Code Quality",
+    "source": "https://martinfowler.com/books/clean-code.html",
+    "content": "Readable names should communicate business intent so maintainers understand why code exists before how it works."
   },
   "top_categories": [
     [
@@ -21,20 +21,15 @@
       146
     ],
     [
-      "Databases",
+      "Code Quality",
       146
     ],
     [
-      "DevOps",
+      "Databases",
       146
     ]
   ],
   "recent_timeline": [
-    {
-      "timestamp": "2026-12-20T18:59:34+08:00",
-      "title": "Use virtual environments by default",
-      "category": "Python"
-    },
     {
       "timestamp": "2026-12-21T06:58:38+08:00",
       "title": "Write one behavior per test",
@@ -79,9 +74,14 @@
       "timestamp": "2026-12-23T20:55:31+08:00",
       "title": "Automate rollback paths",
       "category": "DevOps"
+    },
+    {
+      "timestamp": "2026-12-24T07:47:23+08:00",
+      "title": "Name intent, not mechanics",
+      "category": "Code Quality"
     }
   ],
-  "today_note": "notes/2026-12-23.md",
+  "today_note": "notes/2026-12-24.md",
   "day_counts": {
     "2026-04-16": 4,
     "2026-04-17": 18,
@@ -316,6 +316,7 @@
     "2026-12-20": 3,
     "2026-12-21": 3,
     "2026-12-22": 3,
-    "2026-12-23": 3
+    "2026-12-23": 3,
+    "2026-12-24": 1
   }
 }
