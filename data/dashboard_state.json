@@ -1,11 +1,11 @@
 {
-  "total_entries": 2912,
+  "total_entries": 2913,
   "latest": {
-    "timestamp": "2026-12-25T06:47:41+08:00",
-    "title": "Batch similar tasks",
-    "category": "Productivity",
-    "source": "https://www.atlassian.com/blog/productivity",
-    "content": "Grouping related cognitive tasks reduces context switching overhead and improves steady development throughput."
+    "timestamp": "2026-12-25T10:51:24+08:00",
+    "title": "Retry only safe operations",
+    "category": "Networking",
+    "source": "https://www.rfc-editor.org/rfc/rfc9110",
+    "content": "Not all requests should be retried blindly; non-idempotent calls need safeguards or idempotency keys."
   },
   "top_categories": [
     [
@@ -30,11 +30,6 @@
     ]
   ],
   "recent_timeline": [
-    {
-      "timestamp": "2026-12-22T07:56:18+08:00",
-      "title": "Design for idempotency",
-      "category": "APIs"
-    },
     {
       "timestamp": "2026-12-22T13:17:01+08:00",
       "title": "Log with stable keys",
@@ -79,6 +74,11 @@
       "timestamp": "2026-12-25T06:47:41+08:00",
       "title": "Batch similar tasks",
       "category": "Productivity"
+    },
+    {
+      "timestamp": "2026-12-25T10:51:24+08:00",
+      "title": "Retry only safe operations",
+      "category": "Networking"
     }
   ],
   "today_note": "notes/2026-12-25.md",
@@ -318,6 +318,6 @@
     "2026-12-22": 3,
     "2026-12-23": 3,
     "2026-12-24": 3,
-    "2026-12-25": 1
+    "2026-12-25": 2
   }
 }
