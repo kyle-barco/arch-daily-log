@@ -1,11 +1,11 @@
 {
-  "total_entries": 2913,
+  "total_entries": 2914,
   "latest": {
-    "timestamp": "2026-12-25T10:51:24+08:00",
-    "title": "Retry only safe operations",
-    "category": "Networking",
-    "source": "https://www.rfc-editor.org/rfc/rfc9110",
-    "content": "Not all requests should be retried blindly; non-idempotent calls need safeguards or idempotency keys."
+    "timestamp": "2026-12-25T17:43:05+08:00",
+    "title": "Fail fast on lint and tests",
+    "category": "CI/CD",
+    "source": "https://docs.github.com/actions",
+    "content": "Early pipeline checks give faster feedback loops and reduce wasted compute in late deployment stages."
   },
   "top_categories": [
     [
@@ -21,20 +21,15 @@
       146
     ],
     [
-      "Code Quality",
+      "CI/CD",
       146
     ],
     [
-      "Databases",
+      "Code Quality",
       146
     ]
   ],
   "recent_timeline": [
-    {
-      "timestamp": "2026-12-22T13:17:01+08:00",
-      "title": "Log with stable keys",
-      "category": "Observability"
-    },
     {
       "timestamp": "2026-12-22T20:52:39+08:00",
       "title": "Keep boundaries explicit",
@@ -79,6 +74,11 @@
       "timestamp": "2026-12-25T10:51:24+08:00",
       "title": "Retry only safe operations",
       "category": "Networking"
+    },
+    {
+      "timestamp": "2026-12-25T17:43:05+08:00",
+      "title": "Fail fast on lint and tests",
+      "category": "CI/CD"
     }
   ],
   "today_note": "notes/2026-12-25.md",
@@ -318,6 +318,6 @@
     "2026-12-22": 3,
     "2026-12-23": 3,
     "2026-12-24": 3,
-    "2026-12-25": 2
+    "2026-12-25": 3
   }
 }
