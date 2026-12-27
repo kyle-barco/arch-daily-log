@@ -1,11 +1,11 @@
 {
-  "total_entries": 2917,
+  "total_entries": 2918,
   "latest": {
-    "timestamp": "2026-12-27T10:08:48+08:00",
-    "title": "Write decisions down",
-    "category": "Leadership",
-    "source": "https://adr.github.io/",
-    "content": "Lightweight decision records preserve context, reduce repeated debates, and accelerate onboarding for new contributors."
+    "timestamp": "2026-12-27T16:44:29+08:00",
+    "title": "Prefer small focused commits",
+    "category": "Git",
+    "source": "https://git-scm.com/docs",
+    "content": "Smaller commits are easier to review, easier to revert, and reduce merge conflict risk when multiple contributors work in parallel."
   },
   "top_categories": [
     [
@@ -30,11 +30,6 @@
     ]
   ],
   "recent_timeline": [
-    {
-      "timestamp": "2026-12-23T20:55:31+08:00",
-      "title": "Automate rollback paths",
-      "category": "DevOps"
-    },
     {
       "timestamp": "2026-12-24T07:47:23+08:00",
       "title": "Name intent, not mechanics",
@@ -79,6 +74,11 @@
       "timestamp": "2026-12-27T10:08:48+08:00",
       "title": "Write decisions down",
       "category": "Leadership"
+    },
+    {
+      "timestamp": "2026-12-27T16:44:29+08:00",
+      "title": "Prefer small focused commits",
+      "category": "Git"
     }
   ],
   "today_note": "notes/2026-12-27.md",
@@ -320,6 +320,6 @@
     "2026-12-24": 3,
     "2026-12-25": 3,
     "2026-12-26": 2,
-    "2026-12-27": 1
+    "2026-12-27": 2
   }
 }
