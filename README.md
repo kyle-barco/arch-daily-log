@@ -10,28 +10,29 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 
 ## Dashboard
 
-- Total archive entries: **2919**
-- Today's entries: **1**
+- Total archive entries: **2920**
+- Today's entries: **2**
 - Today's note: `notes/2026-12-28.md`
 
 ### Latest Entry
 
-- Timestamp: `2026-12-28T07:46:55+08:00`
-- Title: **Use virtual environments by default**
-- Category: `Python`
-- Source: https://docs.python.org/3/library/venv.html
-- Summary: Project-specific virtual environments prevent dependency leaks across projects and make builds more reproducible on CI.
+- Timestamp: `2026-12-28T12:03:03+08:00`
+- Title: **Write one behavior per test**
+- Category: `Testing`
+- Source: https://martinfowler.com/bliki/UnitTest.html
+- Summary: Single-purpose tests fail with clearer intent and reduce time spent diagnosing what actually regressed.
 
 ### Top Categories
 
+- `Testing`: 147
 - `APIs`: 146
 - `Accessibility`: 146
 - `Architecture`: 146
 - `Backend`: 146
-- `CI/CD`: 146
 
 ### Recent Timeline
 
+- `2026-12-28T12:03:03+08:00` | **Write one behavior per test** (Testing)
 - `2026-12-28T07:46:55+08:00` | **Use virtual environments by default** (Python)
 - `2026-12-27T16:44:29+08:00` | **Prefer small focused commits** (Git)
 - `2026-12-27T10:08:48+08:00` | **Write decisions down** (Leadership)
@@ -41,4 +42,3 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 - `2026-12-25T10:51:24+08:00` | **Retry only safe operations** (Networking)
 - `2026-12-25T06:47:41+08:00` | **Batch similar tasks** (Productivity)
 - `2026-12-24T19:47:28+08:00` | **Keep runbooks close to code** (Documentation)
-- `2026-12-24T12:20:03+08:00` | **Use exponential backoff with jitter** (Reliability)
