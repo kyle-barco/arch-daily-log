@@ -26342,6 +26342,15 @@
       "title": "Set realistic timeouts everywhere",
       "content": "Explicit timeouts on outbound calls prevent thread exhaustion and keep cascading failures contained.",
       "source": "https://sre.google/sre-book/addressing-cascading-failures/"
+    },
+    {
+      "id": "entry-2026-12-31-64f2c19618",
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T10:55:46+08:00",
+      "category": "DevOps",
+      "title": "Automate rollback paths",
+      "content": "A tested rollback mechanism shortens incident duration and increases confidence during high-frequency deployments.",
+      "source": "https://cloud.google.com/architecture/devops"
     }
   ]
 }
