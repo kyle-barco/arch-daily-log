@@ -10,17 +10,17 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 
 ## Dashboard
 
-- Total archive entries: **2929**
-- Today's entries: **3**
-- Today's note: `notes/2026-12-31.md`
+- Total archive entries: **2930**
+- Today's entries: **1**
+- Today's note: `notes/2027-01-01.md`
 
 ### Latest Entry
 
-- Timestamp: `2026-12-31T18:02:23+08:00`
-- Title: **Name intent, not mechanics**
-- Category: `Code Quality`
-- Source: https://martinfowler.com/books/clean-code.html
-- Summary: Readable names should communicate business intent so maintainers understand why code exists before how it works.
+- Timestamp: `2027-01-01T06:59:42+08:00`
+- Title: **Use exponential backoff with jitter**
+- Category: `Reliability`
+- Source: https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/
+- Summary: Backoff plus jitter avoids retry storms and improves recovery behavior when downstream systems are degraded.
 
 ### Top Categories
 
@@ -32,6 +32,7 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 
 ### Recent Timeline
 
+- `2027-01-01T06:59:42+08:00` | **Use exponential backoff with jitter** (Reliability)
 - `2026-12-31T18:02:23+08:00` | **Name intent, not mechanics** (Code Quality)
 - `2026-12-31T10:55:46+08:00` | **Automate rollback paths** (DevOps)
 - `2026-12-31T06:28:40+08:00` | **Set realistic timeouts everywhere** (Backend)
@@ -41,4 +42,3 @@ Automated knowledge maintenance repository. It appends practical daily notes and
 - `2026-12-29T12:38:44+08:00` | **Design for idempotency** (APIs)
 - `2026-12-29T07:13:25+08:00` | **Add indexes for real query patterns** (Databases)
 - `2026-12-28T20:59:01+08:00` | **Rotate credentials on schedule** (Security)
-- `2026-12-28T12:03:03+08:00` | **Write one behavior per test** (Testing)
