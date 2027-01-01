@@ -1,11 +1,11 @@
 {
-  "total_entries": 2930,
+  "total_entries": 2931,
   "latest": {
-    "timestamp": "2027-01-01T06:59:42+08:00",
-    "title": "Use exponential backoff with jitter",
-    "category": "Reliability",
-    "source": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
-    "content": "Backoff plus jitter avoids retry storms and improves recovery behavior when downstream systems are degraded."
+    "timestamp": "2027-01-01T11:36:40+08:00",
+    "title": "Keep runbooks close to code",
+    "category": "Documentation",
+    "source": "https://sre.google/workbook/",
+    "content": "Version-controlled operational runbooks age better than external docs and stay aligned with implementation changes."
   },
   "top_categories": [
     [
@@ -30,11 +30,6 @@
     ]
   ],
   "recent_timeline": [
-    {
-      "timestamp": "2026-12-28T20:59:01+08:00",
-      "title": "Rotate credentials on schedule",
-      "category": "Security"
-    },
     {
       "timestamp": "2026-12-29T07:13:25+08:00",
       "title": "Add indexes for real query patterns",
@@ -79,6 +74,11 @@
       "timestamp": "2027-01-01T06:59:42+08:00",
       "title": "Use exponential backoff with jitter",
       "category": "Reliability"
+    },
+    {
+      "timestamp": "2027-01-01T11:36:40+08:00",
+      "title": "Keep runbooks close to code",
+      "category": "Documentation"
     }
   ],
   "today_note": "notes/2027-01-01.md",
@@ -325,6 +325,6 @@
     "2026-12-29": 3,
     "2026-12-30": 2,
     "2026-12-31": 3,
-    "2027-01-01": 1
+    "2027-01-01": 2
   }
 }
